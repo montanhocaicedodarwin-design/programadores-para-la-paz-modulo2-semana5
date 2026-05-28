@@ -1,0 +1,20 @@
+Cómo podrían las API ayudar a que las comunidades compartan
+información, reportes o alertas de manera organizada?
+Serian de mucha ayuda las API dentro de una comunidad ya que actúa 
+como interfaz, ósea como mensajero, comparte información de manera 
+organizada a La comunidad. Donde pueda enviar y recibir información
+sincronizada y transparente, por eso el API juegan un gran papel,
+ya que van a permitir enviar y recibir información organizada, 
+gracias a ese gran trabajo que ejecutan las API la comunidad puede 
+llegar a más personas sin tener que estar tocando puerta a puerta 
+ese sistema le facilitaría mas el trabajo y la comunidad participaría
+más y se mantendría más informada, ya que la información va a llegar
+sincronizada y actualizada…ejemplo:
+Red de Seguridad Vecinal: Los residentes se organizan para prevenir
+delitos y reaccionar rápido ante emergencias.
+Comunidad de Usuarios de Transporte Público: 
+Pasajeros de una ruta de autobús intermunicipal comparten datos para
+optimizar sus tiempos de viaje.
+Comité de Gestión Ambiental y Servicios
+Vecinos de una zona rural o urbana reportan problemas de infraestructura,
+basura o fallas de servicios públicos.

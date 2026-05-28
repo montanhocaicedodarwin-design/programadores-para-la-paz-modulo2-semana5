@@ -1,0 +1,12 @@
+Qué hace esta ruta.
+
+Una ruta es un camino, dirección o trayecto establecido
+que conecta un punto inicial con un punto final.
+
+
+Para qué podría servir en una aplicación comunitaria.
+
+para conectar a un cominidad y brindar inflormacion de interen, 
+ubicaciones o metas comunes, facilitando la comunicación directa y
+colaboración y actividades compartidas sin depender de los 
+de las redes sociales tradicionales o medios de comunicación.
